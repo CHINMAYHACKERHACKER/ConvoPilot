@@ -6,16 +6,16 @@ on:
 
 jobs:
  deploy-job:
-  runs-on: ubuntu@latest
+  runs-on: ubuntu-latest
 
   steps:
    - name: git clone
      uses: actions/checkout@v4
 
    - name: node install
-     uses: actions/setup-node
+     uses: actions/setup-node@v4
      with:
-      node-version: 20
+       node-version: 20
 
    - name: npm install
      run: npm install
