@@ -1,4 +1,4 @@
-name: sample workflow
+name: Sample Workflow
 
 on:
  workflow_dispatch:
@@ -10,7 +10,7 @@ on:
     type: choice
     options:
      - info
-     - warning 
+     - warning
 
 
 jobs:
@@ -21,13 +21,13 @@ jobs:
    - name: git clone
      uses: actions/checkout@v4
 
-   - name: install node
+   - name: Install Node
      uses: actions/setup-node@v4
      with:
        node-version: 20
 
-   - name: install packages
+   - name: Install Packages
      run: npm install
 
-   - name: run application
+   - name: Run Application
      run: npm start      
