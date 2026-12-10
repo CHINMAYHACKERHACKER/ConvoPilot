@@ -6,8 +6,7 @@ on:
    log-level:
     description: 'Enter Environment Log Level'
     required: true
-    default: 'info'
-    type: string
+    type: boolean
 
 
 jobs:
