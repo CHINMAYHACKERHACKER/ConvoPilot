@@ -4,13 +4,10 @@ on:
  workflow_dispatch:
   inputs:
    log-level:
-    description: 'Log level'
+    description: 'Enter Environment Log Level'
     required: true
     default: 'info'
-    type: choice
-    options:
-     - info
-     - warning
+    type: string
 
 
 jobs:
