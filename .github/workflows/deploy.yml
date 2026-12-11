@@ -1,13 +1,15 @@
-name: Sample Workflow
+name: sample workflow
 
 on:
  workflow_dispatch:
-  inputs:
-   log-level:
-    description: 'Enter Environment Log Level'
-    required: true
-    type: boolean
-
+  input:
+   description: select log level
+   required: true
+   type: choice
+   options:
+    - warning
+    - error
+    - info
 
 jobs:
  sample-job:
@@ -17,13 +19,13 @@ jobs:
    - name: git clone
      uses: actions/checkout@v4
 
-   - name: Install Node
+   - name: install npm
      uses: actions/setup-node@v4
      with:
-       node-version: 20
+      - node-version: 20
 
-   - name: Install Packages
+   - name: package install
      run: npm install
 
-   - name: Run Application
-     run: npm start      
+   - name: run application
+     run: npm start           
