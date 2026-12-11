@@ -1,9 +1,9 @@
-name: sample workflow
+name: Sample Workflow
 
 on:
  workflow_dispatch:
   input:
-   description: select log level
+   description: Select Log Level
    required: true
    type: choice
    options:
@@ -16,16 +16,16 @@ jobs:
   runs-on: ubuntu-latest
 
   steps:
-   - name: git clone
+   - name: Git Clone
      uses: actions/checkout@v4
 
-   - name: install npm
+   - name: Install Npm
      uses: actions/setup-node@v4
      with:
       - node-version: 20
 
-   - name: package install
+   - name: Package Install
      run: npm install
 
-   - name: run application
+   - name: Run Application
      run: npm start           
