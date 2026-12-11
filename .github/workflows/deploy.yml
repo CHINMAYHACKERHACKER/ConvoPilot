@@ -2,7 +2,7 @@ name: Sample Workflow
 
 on:
  workflow_dispatch:
-  input:
+  inputs:
    description: Select Log Level
    required: true
    type: choice
@@ -22,7 +22,7 @@ jobs:
    - name: Install Npm
      uses: actions/setup-node@v4
      with:
-      - node-version: 20
+       node-version: 20
 
    - name: Package Install
      run: npm install
