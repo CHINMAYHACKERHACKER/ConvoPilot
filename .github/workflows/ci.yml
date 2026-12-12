@@ -1,0 +1,24 @@
+name: CI Workflow
+
+on:
+    push:
+        branches: [main]
+
+jobs:
+    Build:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Git Clone
+              uses: actions/checkout@v4
+            
+            - name: Intsall Node
+              uses: actions/setup-node@v4
+              with:
+                node-version: 20
+            
+            - name: Intsall Node Modules
+              run: npm install
+            
+            - name: Build Completed
+              run: echo "Build Completed" 

@@ -1,0 +1,15 @@
+name: CD Workflow
+
+on:
+    workflow_run:
+        workflows: "CI Workflow"
+        types: [completed]
+
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+        
+        steps:
+            - name: Deploying To Production
+              run: echo "Deploying to prod"
+            
