@@ -4,13 +4,13 @@ on:
  workflow_dispatch:
    inputs:
     log-level:
-    descrption: Select Log Application Level
-    required: true
-    type: choice
-    options:
-    - info
-    - warning
-    - error
+        description: Select Log Application Level
+        required: true
+        type: choice
+        options:
+          - info
+          - warning
+          - error
 
 jobs:
  sample-jobs:
