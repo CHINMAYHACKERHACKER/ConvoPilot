@@ -2,12 +2,12 @@ name: Sample Workflow
 
 on:
  workflow_dispatch:
-  inputs:
-   log-level:
-   descrption: Select Log Application Level
-   required: true
-   type: choice
-   options:
+   inputs:
+    log-level:
+    descrption: Select Log Application Level
+    required: true
+    type: choice
+    options:
     - info
     - warning
     - error
@@ -29,4 +29,4 @@ jobs:
      run: npm install
 
    - name: Run Application
-     run: npm start     
+     run: npm start
