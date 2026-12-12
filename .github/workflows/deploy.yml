@@ -1,33 +1,32 @@
-
 name: Sample Workflow
 
 on:
-  workflow_dispatch:
-    inputs:
-      log-level:
-        description: Select Log Level
-        required: true
-        type: choice
-        options:
-          - warning
-          - error
-          - info
+ workflow_dispatch:
+  inputs:
+   log-level:
+   descrption: Select Log Application Level
+   required: true
+   type: choice
+   options:
+    - info
+    - warning
+    - error
 
 jobs:
-  sample-job:
-    runs-on: ubuntu-latest
+ sample-jobs:
+  runs-on: ubuntu-latest
 
-    steps:
-      - name: Git Clone
-        uses: actions/checkout@v4
+  steps:
+   - name: Git Clone
+     uses: actions/checkout@v4
 
-      - name: Install Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
+   - name: install node
+     uses: actions/setup-node@v4
+     with:
+      node-version: 20
 
-      - name: Package Install
-        run: npm install
+   - name: Package Install
+     run: npm install
 
-      - name: Run Application
-        run: npm start
+   - name: Run Application
+     run: npm start     
