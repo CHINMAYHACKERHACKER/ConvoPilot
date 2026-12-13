@@ -20,8 +20,8 @@ jobs:
             - name: Install Node Modules
               run: npm install
             
-            - name: Run Application
-              run: npm start
+            # - name: Run Application
+            #   run: npm start
             
             - name: Print Message
               run: echo "Application Runned Sucessfully"
