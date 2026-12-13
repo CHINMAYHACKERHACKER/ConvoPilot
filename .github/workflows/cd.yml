@@ -7,7 +7,7 @@ on:
 
 jobs:
     CD-Workflow:
-       if: ${{ github.event.workflow_run.conclusion=='scucess' }} 
+       if: ${{ github.event.workflow_run.conclusion == 'scucess' }}
        runs-on: ubuntu-latest
 
        steps:
