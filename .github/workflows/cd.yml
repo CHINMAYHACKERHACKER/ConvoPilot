@@ -1,15 +1,15 @@
-name: CD Workflow
+name: Sample CD Workflow
 
 on:
     workflow_run:
-        workflows: "CI Workflow"
-        types: [completed]
+        workflows: "Sample CI Workflow"
+        types: [ completed ]
 
 jobs:
-    deploy:
-        runs-on: ubuntu-latest
-        
-        steps:
-            - name: Deploying To Production
-              run: echo "Deploying to prod"
-            
+    CD-Workflow:
+       if: ${{ github.event.workflow_run.conclusion=='scucess' }} 
+       runs-on: ubuntu-latest
+
+       steps:
+        - name: Deploying on prod
+          run: echo "Deploying on prod"
