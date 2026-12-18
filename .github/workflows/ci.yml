@@ -1,27 +1,23 @@
-name: Sample CI Workflow
+name: Simple CI WorkFlow
 
 on:
-    workflow_dispatch
+    workflow_dispatch:
 
-    
 jobs:
-    CI-Workflow:
+    CI-WorkFlow:
         runs-on: ubuntu-latest
         
         steps:
-            - name: Clone Repo
+            - name: Git Clone
               uses: actions/checkout@v4
-
-            - name: Intsall Node
+            
+            - name: Install Node
               uses: actions/setup-node@v4
               with:
                 node-version: 20
             
-            - name: Install Node Modules
+            - name: Install NodeModules
               run: npm install
-            
-            # - name: Run Application
-            #   run: npm start
-            
+
             - name: Print Message
-              run: echo "Application Runned Sucessfully"
+              run: echo "Application Running Sucessfully"
